@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact D.E.T</title>
+  <link rel="icon" href="images/det-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <a href="index.html" class="logo">
+    <img src="images/det-logo.png" alt="D.E.T Logo">
+    <span>D.E.T</span>
+  </a>
+
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Toggle Menu">☰</button>
+
+  <nav id="menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="programs.html">Programs</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html" class="active">Contact</a>
+  </nav>
+</header>
+
+<section class="page-header">
+  <h1>Contact D.E.T</h1>
+  <p>Connect with Developing Engineering Technology to partner, volunteer, or support our youth.</p>
+</section>
+
+<section>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h2>Get in Touch</h2>
+      <p>
+        We welcome donors, volunteers, sponsors,
+        technology partners and community supporters.
+      </p>
+      <p>
+        <strong>Phone:</strong> 0117658859
+      </p>
+      <p>
+        <strong>Email:</strong> det.community@gmail.com
+      </p>
+      <p>
+        <strong>Location:</strong> Kalobeyei Camp 2, Kenya
+      </p>
+    </div>
+
+    <form action="https://formsubmit.co/det.community@gmail.com" method="POST">
+      <input type="hidden" name="_next" value="https://yourdomain.com/thankyou.html">
+      <input type="hidden" name="_subject" value="New D.E.T Contact Form Submission">
+
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="email" name="email" placeholder="Email Address" required>
+      <input type="text" name="organization" placeholder="Organization (Optional)">
+      <textarea name="message" rows="7" placeholder="Write your message..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+
+<section class="donation">
+  <div class="support-grid">
+    <h2 class="section-title">Support D.E.T</h2>
+    <p class="section-subtitle">
+      We are currently looking for partners and contributions in the following areas:
+    </p>
+
+    <ul class="support-list">
+      <li>Technology Equipment Donations</li>
+      <li>Volunteer Trainers</li>
+      <li>Community Partners</li>
+      <li>Financial Sponsors</li>
+      <li>Networking Equipment</li>
+      <li>Media Production Equipment</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <img src="images/det-logo.png" class="footer-logo" alt="D.E.T Logo">
+  <h3>D.E.T</h3>
+  <p>Developing Engineering Technology</p>
+  <p>Empowering Youth and Orphans Through Technology, Innovation and Opportunity.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="programs.html">Programs</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p>Location: Kalobeyei Camp 2, Kenya | Phone: 0117658859</p>
+</footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
